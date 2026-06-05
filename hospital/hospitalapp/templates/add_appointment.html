@@ -1,0 +1,18 @@
+<h2>Book Appointment</h2>
+
+<form method="POST">
+
+{% csrf_token %}
+
+<input type="text" name="patient" placeholder="Patient Name">
+<br><br>
+
+<input type="text" name="doctor" placeholder="Doctor Name">
+<br><br>
+
+<input type="date" name="date">
+<br><br>
+
+<button type="submit">Book</button>
+
+</form>

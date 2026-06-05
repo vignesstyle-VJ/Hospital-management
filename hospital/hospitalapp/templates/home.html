@@ -1,0 +1,39 @@
+<h1>Hospital Management System</h1>
+
+<a href="/add-doctor/">Add Doctor</a>
+<br><br>
+
+<a href="/add-patient/">Add Patient</a>
+<br><br>
+
+<a href="/add-appointment/">Book Appointment</a>
+
+<hr>
+
+<h2>Doctors</h2>
+
+{% for doctor in doctors %}
+<p>{{ doctor.name }} - {{ doctor.department }}</p>
+{% endfor %}
+
+<hr>
+
+<h2>Patients</h2>
+
+{% for patient in patients %}
+<p>{{ patient.name }} - {{ patient.disease }}</p>
+{% endfor %}
+
+<hr>
+
+<h2>Appointments</h2>
+
+{% for appointment in appointments %}
+<p>
+{{ appointment.patient }}
+with
+{{ appointment.doctor }}
+on
+{{ appointment.date }}
+</p>
+{% endfor %}
